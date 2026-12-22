@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">TRUNGHIEU personal brand logo</title>
+  <desc id="desc">A modern blue and navy TH monogram with a dynamic orbital swoosh and TRUNGHIEU wordmark.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13C8FF"/>
+      <stop offset="0.52" stop-color="#087BFF"/>
+      <stop offset="1" stop-color="#1745E8"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172B50"/>
+      <stop offset="1" stop-color="#050B18"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#087BFF"/>
+      <stop offset="0.55" stop-color="#12C9FF"/>
+      <stop offset="1" stop-color="#1745E8"/>
+    </linearGradient>
+  </defs>
+  <!-- Transparent background; suitable for light or dark surfaces. -->
+  <g transform="translate(0,12)">
+    <!-- Angular T -->
+    <path d="M330 220 H850 L770 305 H650 V505 L555 575 V305 H250 Z" fill="url(#blue)"/>
+    <!-- Angular H -->
+    <path d="M635 360 L735 292 V435 L865 345 V615 L765 685 V525 L635 615 Z" fill="url(#navy)"/>
+    <!-- Dynamic orbit accent -->
+    <path d="M285 545 C360 425 535 355 740 330 C900 311 1000 350 1010 425 C1020 500 940 565 865 605 C930 540 960 475 925 435 C880 382 760 390 640 420 C500 455 385 520 315 600 Z" fill="none" stroke="url(#orbit)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M325 585 C430 625 565 620 700 575" fill="none" stroke="#08BFFF" stroke-width="9" stroke-linecap="round" opacity="0.95"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="600" y="815" text-anchor="middle" font-family="Montserrat, Poppins, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="13" fill="#071326">TRUNGHIEU</text>
+  <path d="M255 850 H945" stroke="url(#blue)" stroke-width="8" stroke-linecap="round"/>
+</svg>
