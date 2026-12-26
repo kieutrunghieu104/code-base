@@ -34,7 +34,6 @@ code_base/
     │       │       ├── user.service.js
     │       │       └── user.validation.js
     │       ├── providers/                # External library / third-party SDK wrappers (Adapters)
-    │       │   ├── index.js              # Optional barrel export for providers
     │       │   ├── mail.provider.js      # Email delivery (Nodemailer / Resend / SendGrid)
     │       └── utils/                    # Utility functions and helper classes
     │           └── AppError.js           # Custom Error class for standardized HTTP errors
